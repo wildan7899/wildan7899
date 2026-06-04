@@ -37,9 +37,13 @@ I'm an Informatics Engineering student and an enthusiastic software developer. I
 ### 👨‍💻 About Me
 <table>
 
-- 🌱 I’m currently focusing on **Mobile Development, Algorithms, and C++**.
-- 🚀 Always open to collaborating on exciting projects and open-source contributions.
-- 💬 Ask me about **tech, programming, or anything related to software development**.
+🌱 I’m currently focusing on **Mobile Development** and **Cyber Security**.
+
+🔐 Interested in learning about ethical hacking, network security, and secure software development.
+
+🚀 Always open to collaborating on exciting projects and open-source contributions.
+
+💬 Ask me about tech, programming, cyber security, or anything related to software development.
 <br>
 <br>
 
