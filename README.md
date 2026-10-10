@@ -134,18 +134,4 @@ I'm an Informatics Engineering student and an enthusiastic software developer. I
 <img src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/icon.png" />
 
 
-<div align="center">
-<pre>
-  ▄ ▄   ▄█ █     ██▄   ██      ▄          ▄▄▄▄▄   ▄█▄    ████▄    ▄▄▄▄▀ ▄▄▄▄▀     █  █▀ ▄███▄      ▄      ▄   ▄███▄   ██▄ ▀▄    ▄ 
- █   █  ██ █     █  █  █ █      █        █     ▀▄ █▀ ▀▄  █   █ ▀▀▀ █ ▀▀▀ █        █▄█   █▀   ▀      █      █  █▀   ▀  █  █  █  █  
-█ ▄   █ ██ █     █   █ █▄▄█ ██   █     ▄  ▀▀▀▀▄   █   ▀  █   █     █     █        █▀▄   ██▄▄    ██   █ ██   █ ██▄▄    █   █  ▀█   
-█  █  █ ▐█ ███▄  █  █  █  █ █ █  █      ▀▄▄▄▄▀    █▄  ▄▀ ▀████    █     █         █  █  █▄   ▄▀ █ █  █ █ █  █ █▄   ▄▀ █  █   █    
- █ █ █   ▐     ▀ ███▀     █ █  █ █                ▀███▀          ▀     ▀            █   ▀███▀   █  █ █ █  █ █ ▀███▀   ███▀ ▄▀     
-  ▀ ▀                    █  █   ██                                                 ▀            █   ██ █   ██                     
-                        ▀                                                                                                         
-</pre>
-
-
-
-
 
