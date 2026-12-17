@@ -4,25 +4,25 @@
   <img src="./assets/profile-typing-v25.svg" width="80%" alt="Cybersecurity enthusiast, exploring network security and building software" />
 </p>
 
-## About me
-
-I'm an Informatics Engineering student from Indonesia, interested in network security and how systems work. I also build desktop and mobile applications and am learning Dart and Flutter.
+<p align="center">
+  <img src="./assets/v26-about.svg" width="100%" alt="About me: Informatics Engineering student from Indonesia, interested in network security and systems. Building desktop and mobile apps; learning Dart and Flutter." />
+</p>
 
 ## Tech stack
 
 <p align="center">
-  <img src="./assets/tech-stack-v25.svg" width="100%" alt="Languages and tools: Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
+  <img src="./assets/tech-stack-v25.svg" width="100%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
 </p>
 
 ## Projects
 
-| Project | Description |
-| :--- | :--- |
-| [Time Stone Stopwatch](https://github.com/wildan7899/TimeStoneStopwatch) | Desktop stopwatch built with Java Swing. |
-| [Stark Reactor](https://github.com/wildan7899/StarkReactor) | Java Swing simulation using threads, JDBC and MySQL. |
-| [Sistem Antrian Kafe](https://github.com/wildan7899/Sistem-Antrian-Kafe) | Queue management using three linked-list implementations. |
-
-[Browse all repositories](https://github.com/wildan7899?tab=repositories)
+<p align="center">
+  <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/v26-project-time.svg" width="100%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
+  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/v26-project-stark.svg" width="100%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
+  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/v26-project-kafe.svg" width="100%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
+  <br />
+  <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/v26-repos.svg" width="48%" alt="Browse public repositories" /></a>
+</p>
 
 <p align="center">
   <img src="./assets/v2-divider.svg" width="100%" alt="" />
@@ -30,11 +30,18 @@ I'm an Informatics Engineering student from Indonesia, interested in network sec
 
 ## GitHub activity
 
-[View contributions](https://github.com/wildan7899#contribution-activity)
+<p align="center">
+  <a href="https://github.com/wildan7899#contribution-activity"><img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=10121D&amp;border=765134&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" width="80%" alt="GitHub contribution streak" /></a>
+  <br />
+  <a href="https://github.com/wildan7899#contribution-activity"><img src="./assets/v26-activity.svg" width="48%" alt="View GitHub contribution history" /></a>
+</p>
 
 ## Contact
 
-[Email](mailto:afandikaw@gmail.com) · [Instagram](https://www.instagram.com/wldnmadridista/)
+<p align="center">
+  <a href="mailto:afandikaw@gmail.com"><img src="./assets/v26-contact-email.svg" width="48%" alt="Send an email" /></a>
+  <a href="https://www.instagram.com/wldnmadridista/"><img src="./assets/v26-contact-instagram.svg" width="48%" alt="Visit Instagram profile" /></a>
+</p>
 
 <p align="center">
   <img src="./assets/profile-footer-v25.svg" width="100%" alt="Thanks for visiting — Wildan Afandika" />
