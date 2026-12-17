@@ -1,17 +1,19 @@
 <p align="center">
-  <img src="./assets/profile-header-v22.svg" width="100%" alt="Wildan Afandika — Informatics Engineering student" />
+  <img src="./assets/profile-header-v23.svg" width="100%" alt="Wildan Afandika — Informatics Engineering student interested in cybersecurity and software development" />
 </p>
 
 ## About me
 
-I'm an Informatics Engineering student from Indonesia. I enjoy building desktop and mobile applications, learning how software works, and experimenting with UI design.
+I'm an Informatics Engineering student from Indonesia with a primary interest in cybersecurity. I enjoy exploring network security, understanding how systems work, and learning how software can be made more secure.
 
-I'm currently learning Dart and Flutter, while working on projects in Java.
+I also build software, especially desktop and mobile applications, and I'm currently learning Dart and Flutter.
+
+**Interests:** Cybersecurity (65%) · Software development (35%)
 
 ## Tech stack
 
 <p align="center">
-  <img src="./assets/tech-stack-v22.svg" width="100%" alt="Java, C++, Python, Dart, Flutter, MySQL, Git and Android" />
+  <img src="./assets/tech-stack-v23.svg" width="100%" alt="Java, C++, Python, Dart, Flutter, MySQL, Git and Android" />
 </p>
 
 **Languages:** Java, C/C++, Python, Dart, JavaScript, Kotlin  
