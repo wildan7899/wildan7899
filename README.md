@@ -8,13 +8,17 @@
   <img src="./assets/v26-about.svg" width="100%" alt="About me: Informatics Engineering student from Indonesia, interested in network security and systems. Building desktop and mobile apps; learning Dart and Flutter." />
 </p>
 
-<h2 align="center">Tech stack</h2>
+<p align="center">
+  <img src="./assets/heading-tech-stack-v28.svg" width="75%" alt="Tech stack" />
+</p>
 
 <p align="center">
   <img src="./assets/tech-stack-v27.svg" width="82%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
 </p>
 
-<h2 align="center">Projects</h2>
+<p align="center">
+  <img src="./assets/heading-projects-v28.svg" width="75%" alt="Projects" />
+</p>
 
 <p align="center">
   <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/project-time-v27.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
@@ -28,7 +32,9 @@
   <img src="./assets/v2-divider.svg" width="100%" alt="" />
 </p>
 
-## GitHub activity
+<p align="center">
+  <img src="./assets/heading-activity-v28.svg" width="75%" alt="GitHub activity" />
+</p>
 
 <p align="center">
   <a href="https://github.com/wildan7899#contribution-activity"><img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=10121D&amp;border=765134&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" width="80%" alt="GitHub contribution streak" /></a>
@@ -36,7 +42,9 @@
   <a href="https://github.com/wildan7899#contribution-activity"><img src="./assets/v26-activity.svg" width="48%" alt="View GitHub contribution history" /></a>
 </p>
 
-## Contact
+<p align="center">
+  <img src="./assets/heading-contact-v28.svg" width="75%" alt="Contact" />
+</p>
 
 <p align="center">
   <a href="mailto:afandikaw@gmail.com"><img src="./assets/v26-contact-email.svg" width="48%" alt="Send an email" /></a>
