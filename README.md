@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/v26-about.svg" width="100%" alt="About me: Informatics Engineering, interested in network security and systems. Building desktop and mobile apps; learning Dart and Flutter." />
+  <img src="./assets/v26-about.svg" width="100%" alt="About me: Interested in network security and systems. Building desktop and mobile apps and learning Dart and Flutter." />
 </p>
 
 <p align="center">
