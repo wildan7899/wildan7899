@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/profile-header-v25.svg" width="100%" alt="Wildan Afandika — Informatics Engineering student, cybersecurity and software development" />
+  <img src="./assets/profile-header.svg" width="100%" alt="Wildan Afandika — Informatics Engineering student, cybersecurity and software development" />
   <br />
-  <img src="./assets/profile-typing-v25.svg" width="80%" alt="Cybersecurity enthusiast, exploring network security and building software" />
+  <img src="./assets/typing-intro.svg" width="80%" alt="Cybersecurity enthusiast, learning network security, exploring systems and building software" />
 </p>
 
 <p align="center">
-  <img src="./assets/v26-about.svg" width="100%" alt="About me: Interested in network security and systems. Building desktop and mobile apps and learning Dart and Flutter." />
+  <img src="./assets/about.svg" width="100%" alt="About me: Mostly interested in cybersecurity, especially network security and how systems work. I also enjoy building software and experimenting with new technologies." />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/project-time-v27.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
   <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/stark-reactor-card.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
-  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/project-kafe-v27.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
+  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/cafe-queue-card.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
   <br />
   <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/repos-v27.svg" width="48%" alt="Browse public repositories" /></a>
 </p>
@@ -52,5 +52,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile-footer-v25.svg" width="100%" alt="Thanks for visiting — Wildan Afandika" />
+  <img src="./assets/profile-footer.svg" width="100%" alt="Thanks for stopping by — Wildan Afandika" />
 </p>
