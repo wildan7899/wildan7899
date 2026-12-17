@@ -1,31 +1,31 @@
 <p align="center">
-  <img src="./assets/header-motion.svg" width="100%" alt="Wildan Afandika — Cybersecurity and software development" />
+  <img src="./assets/header-float.svg" width="100%" alt="Wildan Afandika — Cybersecurity and software development" />
   <br />
-  <img src="./assets/intro-motion.svg" width="80%" alt="Learning network security, exploring systems and building software" />
+  <img src="./assets/intro-float.svg" width="80%" alt="Learning network security, exploring systems and building software" />
 </p>
 
 <p align="center">
-  <img src="./assets/about-motion.svg" width="100%" alt="About me: My main interests are cybersecurity, networks and systems. I also enjoy building software and exploring new technologies." />
+  <img src="./assets/about-float.svg" width="100%" alt="About me: My main interests are cybersecurity, networks and systems. I also enjoy building software and exploring new technologies." />
 </p>
 
 <p align="center">
-  <img src="./assets/heading-tech-stack.svg" width="75%" alt="Tech stack" />
+  <img src="./assets/tech-title.svg" width="75%" alt="Tech stack" />
 </p>
 
 <p align="center">
-  <img src="./assets/technology-orbit.svg" width="82%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
+  <img src="./assets/technology-float.svg" width="82%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
 </p>
 
 <p align="center">
-  <img src="./assets/heading-projects.svg" width="75%" alt="Projects" />
+  <img src="./assets/projects-title.svg" width="75%" alt="Projects" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/time-stone-card.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
-  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/reactor-motion.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
-  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/queue-motion.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
+  <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/time-stone-float.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
+  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/reactor-float.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
+  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/queue-float.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
   <br />
-  <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/repository-card.svg" width="48%" alt="Browse public repositories" /></a>
+  <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/repository-float.svg" width="48%" alt="Browse public repositories" /></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/heading-activity.svg" width="75%" alt="GitHub activity" />
+  <img src="./assets/activity-title.svg" width="75%" alt="GitHub activity" />
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/heading-contact.svg" width="75%" alt="Contact" />
+  <img src="./assets/contact-title.svg" width="75%" alt="Contact" />
 </p>
 
 <p align="center">
