@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Wildan Afandika — Cybersecurity and software development" />
+  <img src="./assets/mystic-header.svg" width="100%" alt="Wildan Afandika — Cybersecurity and software development" />
   <br />
-  <img src="./assets/typing.svg" width="80%" alt="Learning network security, exploring systems and building software" />
+  <img src="./assets/animated-intro.svg" width="80%" alt="Learning network security, exploring systems and building software" />
 </p>
 
 <p align="center">
-  <img src="./assets/about-me.svg" width="100%" alt="About me: My main interests are cybersecurity, networks and systems. I also enjoy building software and exploring new technologies." />
+  <img src="./assets/about-card.svg" width="100%" alt="About me: My main interests are cybersecurity, networks and systems. I also enjoy building software and exploring new technologies." />
 </p>
 
 <p align="center">
