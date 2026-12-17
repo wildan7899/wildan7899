@@ -1,52 +1,52 @@
 <div align="center">
-  <img src="./assets/mystic-header.svg" alt="Wildan Afandika — Mystic Arts" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=900&amp;color=E99A55&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Opening+a+portal+to+new+possibilities...;Building+across+the+multiverse...;One+bug.+One+lesson.+One+commit." alt="Opening a portal to new possibilities" />
+  <img src="./assets/v2-header.svg" width="100%" alt="Wildan Afandika — Mystic Arts II: Multiverse of Madness" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=900&amp;color=F5B16F&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=The+multiverse+is+open.;Every+bug+is+a+new+lesson.;One+commit+at+a+time." alt="The multiverse is open." />
+</div>
+
+<div align="center">
+  <a href="https://giphy.com/gifs/marvelstudios-marvel-benedict-cumberbatch-l0HlUAg91Mi7gkTcY"><img src="https://media.giphy.com/media/l0HlUAg91Mi7gkTcY/giphy.gif" width="48%" alt="Doctor Strange — Marvel Studios" /></a>
+  <a href="https://giphy.com/gifs/marvelstudios-marvel-avengers-18RUgAS9WenUMTsxbo"><img src="https://media.giphy.com/media/18RUgAS9WenUMTsxbo/giphy.gif" width="48%" alt="Doctor Strange in Avengers — Marvel Studios" /></a>
 </div>
 
 ## 01 / The Sorcerer's Archive
 
-I'm Wildan, an Informatics Engineering student from Indonesia. I enjoy building software, exploring how systems work, and experimenting with new technologies.
+<img src="./assets/v2-dossier.svg" width="100%" alt="Wildan — Informatics Engineering student. Exploring software development, mobile apps, cybersecurity, AI and systems. Learning Dart, Flutter and Java." />
 
-```yaml
-current_path:
-  - Software engineering
-  - Mobile development
-  - Cybersecurity fundamentals
-  - AI-assisted development
-learning: Dart & Flutter
-mission: Build. Learn. Improve. Repeat.
-```
+I build, experiment, debug, and learn. Currently exploring mobile development and how software works beneath the surface.
 
-<div align="center">
-  <img src="./assets/time-divider.svg" width="100%" alt="" />
-</div>
+<img src="./assets/v2-divider.svg" width="100%" alt="" />
 
 ## 02 / Arsenal of the Mystic Arts
 
-<div align="center">
-  <p><strong>Languages</strong></p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,py,dart,js,kotlin&amp;theme=dark" alt="Java, C++, C, Python, Dart, JavaScript, Kotlin" />
-  <p><strong>Development &amp; tools</strong></p>
-  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,mysql,git,github,vscode,linux&amp;theme=dark" alt="Flutter, Android Studio, MySQL, Git, GitHub, VS Code, Linux" />
-</div>
+<img src="./assets/v2-orbit.svg" width="100%" alt="Animated technology orbit: Java, C++, Python, Dart, Flutter, MySQL, Git and Android." />
 
 <div align="center">
-  <img src="./assets/time-divider.svg" width="100%" alt="" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,py,dart,kotlin,js,flutter,androidstudio,mysql,git,github,vscode,linux&amp;perline=7&amp;theme=dark" alt="Programming languages and development tools" />
 </div>
+
+<img src="./assets/v2-divider.svg" width="100%" alt="" />
 
 ## 03 / Timeline of the Multiverse
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=0D1117&amp;border=67452C&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" alt="GitHub contribution streak" width="80%" />
-</div>
-
-[Explore my repositories →](https://github.com/wildan7899?tab=repositories) · [Contribution timeline →](https://github.com/wildan7899)
+<img src="./assets/v2-mirror.svg" width="100%" alt="Animated mirror dimension — every commit bends reality." />
 
 <div align="center">
-  <img src="./assets/time-divider.svg" width="100%" alt="" />
+  <a href="https://github.com/wildan7899"><img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=10121D&amp;border=765134&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" width="80%" alt="GitHub contribution streak" /></a>
+  <br/>
+  <a href="https://github.com/wildan7899"><img src="https://github-readme-activity-graph.vercel.app/graph?username=wildan7899&amp;bg_color=10121d&amp;color=e9c6a3&amp;line=ffab54&amp;point=74ffba&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" /></a>
 </div>
 
-## 04 / Open a Portal
+<img src="./assets/v2-divider.svg" width="100%" alt="" />
+
+## 04 / Featured Realms
+
+[Explore my repositories →](https://github.com/wildan7899?tab=repositories)
+
+<div align="center">
+  <a href="https://giphy.com/gifs/marvelstudios-l0HlxJMw7rkPTN8sg"><img src="https://media.giphy.com/media/l0HlxJMw7rkPTN8sg/giphy.gif" width="250" alt="Doctor Strange opening a portal — Marvel Studios" /></a>
+</div>
+
+## 05 / Open a Portal
 
 <div align="center">
   <a href="mailto:afandikaw@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFAB54" alt="Email" /></a>
@@ -55,5 +55,7 @@ mission: Build. Learn. Improve. Repeat.
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=wildan7899&amp;label=Portal%20visitors&amp;color=aa6633&amp;style=flat-square" alt="Profile views" />
   <br/><br/>
-  <img src="./assets/mystic-footer.svg" alt="Infinite possibilities. One commit at a time." width="100%" />
+  <img src="./assets/v2-footer.svg" width="100%" alt="Infinite possibilities. One commit at a time." />
 </div>
+
+<sub>Doctor Strange GIFs: Marvel Studios via GIPHY. Fan-inspired SVG artwork.</sub>
