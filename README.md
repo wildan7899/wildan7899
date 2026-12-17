@@ -1,11 +1,6 @@
 <div align="center">
-  <img src="./assets/v2-header.svg" width="100%" alt="Wildan Afandika — Mystic Arts II: Multiverse of Madness" />
+  <img src="./assets/v2-header.svg" width="100%" alt="Wildan Afandika — Mystic Arts — Infinite Possibilities" />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=900&amp;color=F5B16F&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=The+multiverse+is+open.;Every+bug+is+a+new+lesson.;One+commit+at+a+time." alt="The multiverse is open." />
-</div>
-
-<div align="center">
-  <a href="https://giphy.com/gifs/marvelstudios-marvel-benedict-cumberbatch-l0HlUAg91Mi7gkTcY"><img src="https://media.giphy.com/media/l0HlUAg91Mi7gkTcY/giphy.gif" width="48%" alt="Doctor Strange — Marvel Studios" /></a>
-  <a href="https://giphy.com/gifs/marvelstudios-marvel-avengers-18RUgAS9WenUMTsxbo"><img src="https://media.giphy.com/media/18RUgAS9WenUMTsxbo/giphy.gif" width="48%" alt="Doctor Strange in Avengers — Marvel Studios" /></a>
 </div>
 
 ## 01 / The Sorcerer's Archive
@@ -16,7 +11,7 @@ I build, experiment, debug, and learn. Currently exploring mobile development an
 
 <img src="./assets/v2-divider.svg" width="100%" alt="" />
 
-## 02 / Arsenal of the Mystic Arts
+## 02 / Tech Stack
 
 <img src="./assets/v2-orbit.svg" width="100%" alt="Animated technology orbit: Java, C++, Python, Dart, Flutter, MySQL, Git and Android." />
 
@@ -38,13 +33,9 @@ I build, experiment, debug, and learn. Currently exploring mobile development an
 
 <img src="./assets/v2-divider.svg" width="100%" alt="" />
 
-## 04 / Featured Realms
+## 04 / Projects
 
 [Explore my repositories →](https://github.com/wildan7899?tab=repositories)
-
-<div align="center">
-  <a href="https://giphy.com/gifs/marvelstudios-l0HlxJMw7rkPTN8sg"><img src="https://media.giphy.com/media/l0HlxJMw7rkPTN8sg/giphy.gif" width="250" alt="Doctor Strange opening a portal — Marvel Studios" /></a>
-</div>
 
 ## 05 / Open a Portal
 
@@ -58,4 +49,3 @@ I build, experiment, debug, and learn. Currently exploring mobile development an
   <img src="./assets/v2-footer.svg" width="100%" alt="Infinite possibilities. One commit at a time." />
 </div>
 
-<sub>Doctor Strange GIFs: Marvel Studios via GIPHY. Fan-inspired SVG artwork.</sub>
