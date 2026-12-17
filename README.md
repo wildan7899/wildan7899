@@ -8,20 +8,20 @@
   <img src="./assets/v26-about.svg" width="100%" alt="About me: Informatics Engineering student from Indonesia, interested in network security and systems. Building desktop and mobile apps; learning Dart and Flutter." />
 </p>
 
-## Tech stack
+<h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="./assets/tech-stack-v25.svg" width="100%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
+  <img src="./assets/tech-stack-v27.svg" width="82%" alt="Java, C++, Python, Dart, Flutter, Linux, MySQL and Git. Current focus: cybersecurity, network security and systems." />
 </p>
 
-## Projects
+<h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/v26-project-time.svg" width="100%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
-  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/v26-project-stark.svg" width="100%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
-  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/v26-project-kafe.svg" width="100%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
+  <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/project-time-v27.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
+  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/project-stark-v27.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
+  <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/project-kafe-v27.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
   <br />
-  <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/v26-repos.svg" width="48%" alt="Browse public repositories" /></a>
+  <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/repos-v27.svg" width="48%" alt="Browse public repositories" /></a>
 </p>
 
 <p align="center">
