@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://github.com/wildan7899/TimeStoneStopwatch"><img src="./assets/project-time-v27.svg" width="94%" alt="Time Stone Stopwatch — Java Swing desktop stopwatch. View repository." /></a>
-  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/project-stark-v27.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
+  <a href="https://github.com/wildan7899/StarkReactor"><img src="./assets/stark-reactor-card.svg" width="94%" alt="Stark Reactor — Java Swing, threads, JDBC and MySQL. View repository." /></a>
   <a href="https://github.com/wildan7899/Sistem-Antrian-Kafe"><img src="./assets/project-kafe-v27.svg" width="94%" alt="Sistem Antrian Kafe — Queue management using linked lists. View repository." /></a>
   <br />
   <a href="https://github.com/wildan7899?tab=repositories"><img src="./assets/repos-v27.svg" width="48%" alt="Browse public repositories" /></a>
