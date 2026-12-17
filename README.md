@@ -1,51 +1,53 @@
-<div align="center">
-  <img src="./assets/v2-header.svg" width="100%" alt="Wildan Afandika — Mystic Arts — Infinite Possibilities" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3000&amp;pause=900&amp;color=F5B16F&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=The+multiverse+is+open.;Every+bug+is+a+new+lesson.;One+commit+at+a+time." alt="The multiverse is open." />
-</div>
+<p align="center">
+  <img src="./assets/profile-header-v22.svg" width="100%" alt="Wildan Afandika — Informatics Engineering student" />
+</p>
 
-## 01 / The Sorcerer's Archive
+## About me
 
-<img src="./assets/v2-dossier.svg" width="100%" alt="Wildan — Informatics Engineering student. Exploring software development, mobile apps, cybersecurity, AI and systems. Learning Dart, Flutter and Java." />
+I'm an Informatics Engineering student from Indonesia. I enjoy building desktop and mobile applications, learning how software works, and experimenting with UI design.
 
-I build, experiment, debug, and learn. Currently exploring mobile development and how software works beneath the surface.
+I'm currently learning Dart and Flutter, while working on projects in Java.
 
-<img src="./assets/v2-divider.svg" width="100%" alt="" />
+## Tech stack
 
-## 02 / Tech Stack
+<p align="center">
+  <img src="./assets/tech-stack-v22.svg" width="100%" alt="Java, C++, Python, Dart, Flutter, MySQL, Git and Android" />
+</p>
 
-<img src="./assets/v2-orbit.svg" width="100%" alt="Animated technology orbit: Java, C++, Python, Dart, Flutter, MySQL, Git and Android." />
+**Languages:** Java, C/C++, Python, Dart, JavaScript, Kotlin  
+**Frameworks & tools:** Flutter, Android Studio, MySQL, Git, VS Code, Linux
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,py,dart,kotlin,js,flutter,androidstudio,mysql,git,github,vscode,linux&amp;perline=7&amp;theme=dark" alt="Programming languages and development tools" />
-</div>
+## Projects
 
-<img src="./assets/v2-divider.svg" width="100%" alt="" />
+| Project | Description |
+| :--- | :--- |
+| [Time Stone Stopwatch](https://github.com/wildan7899/TimeStoneStopwatch) | A Java Swing stopwatch with an animated interface, start, pause, resume and reset controls. |
+| [Stark Reactor](https://github.com/wildan7899/StarkReactor) | A desktop charging simulation using Java Swing, threads and MySQL via JDBC. |
+| [Sistem Antrian Kafe](https://github.com/wildan7899/Sistem-Antrian-Kafe) | A Java console application exploring queue management with three linked-list implementations. |
 
-## 03 / Timeline of the Multiverse
+[All public repositories](https://github.com/wildan7899?tab=repositories)
 
-<img src="./assets/v2-mirror.svg" width="100%" alt="Animated mirror dimension — every commit bends reality." />
+<p align="center">
+  <img src="./assets/v2-divider.svg" width="100%" alt="" />
+</p>
 
-<div align="center">
-  <a href="https://github.com/wildan7899"><img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=10121D&amp;border=765134&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" width="80%" alt="GitHub contribution streak" /></a>
-  <br/>
-  <a href="https://github.com/wildan7899"><img src="https://github-readme-activity-graph.vercel.app/graph?username=wildan7899&amp;bg_color=10121d&amp;color=e9c6a3&amp;line=ffab54&amp;point=74ffba&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" /></a>
-</div>
+## GitHub activity
 
-<img src="./assets/v2-divider.svg" width="100%" alt="" />
+<p align="center">
+  <a href="https://github.com/wildan7899">
+    <img src="https://streak-stats.demolab.com?user=wildan7899&amp;theme=dark&amp;background=10121D&amp;border=765134&amp;ring=FFAB54&amp;fire=FFAB54&amp;currStreakLabel=FFAB54&amp;sideLabels=E9C6A3&amp;dates=9DA7B3" width="80%" alt="GitHub contribution streak" />
+  </a>
+</p>
 
-## 04 / Projects
+[View contribution history](https://github.com/wildan7899#contribution-activity)
 
-[Explore my repositories →](https://github.com/wildan7899?tab=repositories)
+## Contact
 
-## 05 / Open a Portal
-
-<div align="center">
+<p align="center">
   <a href="mailto:afandikaw@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFAB54" alt="Email" /></a>
   <a href="https://instagram.com/wldnmadridista"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&amp;logo=instagram&amp;logoColor=FFAB54" alt="Instagram" /></a>
-  <a href="https://github.com/wildan7899"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=FFAB54" alt="GitHub" /></a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=wildan7899&amp;label=Portal%20visitors&amp;color=aa6633&amp;style=flat-square" alt="Profile views" />
-  <br/><br/>
-  <img src="./assets/v2-footer.svg" width="100%" alt="Infinite possibilities. One commit at a time." />
-</div>
+</p>
 
+<p align="center">
+  <img src="./assets/profile-footer-v22.svg" width="100%" alt="Thanks for visiting — Wildan Afandika" />
+</p>
